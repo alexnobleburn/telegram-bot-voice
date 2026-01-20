@@ -1,0 +1,10 @@
+node_modules
+dist
+test
+*.md
+.git
+.gitignore
+.idea
+*.iml
+coverage
+.vscode
